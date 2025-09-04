@@ -15,13 +15,6 @@ const App = () => {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
-
-          {/* Define routes for the affiliate section */}
-          <Route path="/affiliate" element={<Page />} />
-          <Route path="/admin" element={<Admin />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/delete-products" element={<DeleteProducts />} />
-          <Route path="/request-product" element={<ProductRequest />} />
         </Routes>
       </BrowserRouter>
       <ToastContainer position="top-right" autoClose={3000} />

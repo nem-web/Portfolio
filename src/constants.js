@@ -119,11 +119,11 @@ export const SkillsInfo = [
       id: 0,
       title: "SmartRoute Visualizer",
       description:
-        "An interactive React-based web app for visualizing pathfinding algorithms like Dijkstra, A*, and BFS with real-time animations. Features internal priority queue simulation, real-time path cost display, and future plans for real-world map integration.",
+        "An interactive React-based web app for visualizing pathfinding algorithms like Dijkstra, and BFS with real-time animations. Features internal priority queue simulation, real-time path cost display, and future plans for real-world map integration.",
       image: smartRouteLogo, // replace with actual image import
-      tags: ["React", "Tailwind CSS", "A*", "BFS", "Dijkstra", "Leaflet"],
+      tags: ["React", "Tailwind CSS", "BFS", "Dijkstra", "Leaflet"],
       github: "https://github.com/nem-web/SmartRoute",
-      webapp: "https://smart-route-nem.netlify.app/",
+      webapp: "https://smartroute-nem.vercel.app/",
     },
     {
       id: 1,

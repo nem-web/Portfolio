@@ -69,10 +69,7 @@ const Footer = () => {
 
         {/* Copyright Text */}
         <p className="text-sm text-gray-400 mt-6">
-          © 2025 Nemchand. All rights reserved.{" "}
-          <a className="underline text-gray-800" href="/affiliate">
-            Affiliate
-          </a>
+          © 2025 Nemchand. All rights reserved.
         </p>
       </div>
     </footer>

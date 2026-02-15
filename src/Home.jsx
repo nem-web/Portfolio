@@ -2,7 +2,9 @@ import React from "react";
 import Navbar from "./components/Navbar/Navbar";
 import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
+import Experience from "./components/Experience/Experience";
 import Work from "./components/Work/Work";
+import Achievements from "./components/Achievements/Achievements";
 import Education from "./components/Education/Education";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
@@ -22,7 +24,9 @@ const Home = () => {
         <Navbar />
         <About />
         <Skills />
+        <Experience />
         <Work />
+        <Achievements />
         <Education />
         <Contact />
         <Footer />

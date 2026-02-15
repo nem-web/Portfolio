@@ -25,9 +25,8 @@ const About = () => {
             <span className="text-white">I am a </span>
             <ReactTypingEffect
               text={[
-                "Software Developer",
-                "Fullstack Developer",
-                "Programmer",
+                "Full-Stack Developer",
+                "Competitive Programmer",
               ]}
               speed={100}
               eraseSpeed={50}
@@ -40,11 +39,7 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am a full-stack developer with over 2 years of experience in
-            building scalable web applications. Skilled in both front-end and
-            back-end development, I specialize in the MERN stack and other
-            modern technologies to create seamless user experiences and
-            efficient solutions.
+            A passionate software engineer with experience in building scalable microservices and interactive web applications. Currently serving as a Lead Full-Stack Developer for a smart attendance platform and actively contributing to open-source. Ranked in the Top 6.6% on LeetCode globally and recognized for optimizing backend latency in high-traffic systems.
           </p>
           {/* Resume Button */}
           <a

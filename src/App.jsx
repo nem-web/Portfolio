@@ -1,21 +1,27 @@
 import React from "react";
-import Home from "./Home";
-import { Route, Routes, BrowserRouter } from "react-router-dom";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import SiteLayout from "./components/SiteLayout";
+import Home from "./Home";
+import Projects from "./pages/Projects";
+import Ideas from "./pages/Ideas";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 
-
-const App = () => {
-  return (
-    <>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />} />
-        </Routes>
-      </BrowserRouter>
-      <ToastContainer position="top-right" autoClose={3000} />
-    </>
-  );
-};
+const App = () => (
+  <BrowserRouter>
+    <Routes>
+      <Route element={<SiteLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/ideas" element={<Ideas />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Route>
+    </Routes>
+    <ToastContainer position="top-right" autoClose={3000} />
+  </BrowserRouter>
+);
 
 export default App;

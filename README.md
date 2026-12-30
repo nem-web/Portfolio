@@ -1,8 +1,17 @@
-# React + Vite
+# NEM Web Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A project-first portfolio for nemweb.store, built with React and Vite.
 
-Currently, two official plugins are available:
+## Pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `/` — project-led introduction and featured work
+- `/projects` — project collection
+- `/ideas` — early thoughts and experiments
+- `/about` — short context about NEM Web
+- `/contact` — ways to connect
+
+## Local development
+
+Install dependencies with `npm install`, then start Vite with `npm run dev`.
+
+The interface uses short opacity transitions and small hover cues. Reduced-motion preferences are respected in the global stylesheet.
